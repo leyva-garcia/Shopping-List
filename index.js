@@ -60,7 +60,7 @@ onValue(itemsInDB, function(snapshot) {
 
     }
     } else {
-        shoppingList.innerHTML = "No items here... yet"
+        shoppingList.innerHTML = "Todavía no hay tareas..."
     }
 })
 
